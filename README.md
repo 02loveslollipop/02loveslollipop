@@ -36,16 +36,6 @@
 Data for search engine crawlers and screen readers:
 | Rank | All-Time Language | Codebase (KB) | Est. Lines | Codebase Share | Currently Coding | Recent Share |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Python | 68,838 KB | 2.01M lines | 63.6% | - | - |
-| 2 | TypeScript | 12,808 KB | 345k lines | 11.8% | - | - |
-| 3 | Java | 10,539 KB | 240k lines | 9.7% | - | - |
-| 4 | JavaScript | 7,544 KB | 203k lines | 7.0% | - | - |
-| 5 | Cython | 1,478 KB | 43.3k lines | 1.4% | - | - |
-| 6 | CSS | 1,190 KB | 38.1k lines | 1.1% | - | - |
-| 7 | Dart | 1,053 KB | 30.0k lines | 1.0% | - | - |
-| 8 | C++ | 862 KB | 23.2k lines | 0.8% | - | - |
-| 9 | LaTeX | 818 KB | 23.9k lines | 0.8% | - | - |
-| 10 | Jupyter Notebook | 706 KB | 15.1k lines | 0.7% | - | - |
 -->
 <!-- END_SECTION:use_to_code -->
 
